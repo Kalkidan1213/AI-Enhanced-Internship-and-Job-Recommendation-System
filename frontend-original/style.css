@@ -1,0 +1,546 @@
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    background: #eeeeee;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.screen {
+    width: 100%;
+    max-width: 350px;
+    min-height: 580px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    text-align: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+
+h1 {
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+h2 {
+    color: #2460ee;
+    font-size: 22px;
+}
+
+h3 {
+    color: #2460ee;
+    font-size: 13px;
+}
+
+p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.subtitle {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+
+
+
+.home-screen {
+    padding: 0;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        #2865f5,
+        #813cf5
+    );
+
+    color: white;
+}
+
+.navbar {
+    height: 48px;
+
+    background: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 18px;
+}
+
+.navbar h3 {
+    color: #2460ee;
+    margin: 0;
+}
+
+.menu-btn {
+    width: auto;
+
+    background: transparent;
+
+    color: #222222;
+
+    font-size: 20px;
+
+    padding: 4px;
+
+    margin: 0;
+}
+
+.menu-btn:hover {
+    background: transparent;
+}
+
+.home-content {
+    padding: 28px 20px;
+    text-align: left;
+}
+
+.tag {
+    display: block;
+
+    width: fit-content;
+
+    margin: 0 auto 20px;
+
+    padding: 8px 12px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.2);
+
+    font-size: 10px;
+}
+
+.home-content h1 {
+    color: white;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: white;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.home-content .white-btn {
+    display: block;
+
+    width: 65%;
+
+    margin: 120px auto 0;
+}
+
+
+
+
+.welcome-screen {
+    background: linear-gradient(
+        145deg,
+        #2865f5,
+        #813cf5
+    );
+
+    color: white;
+
+    overflow: hidden;
+}
+
+.welcome-content {
+    text-align: left;
+}
+
+.welcome-content h2 {
+    color: white;
+    margin-top: 5px;
+}
+
+.welcome-content p {
+    color: white;
+    font-size: 12px;
+    margin-top: 22px;
+    margin-bottom: 25px;
+}
+
+.feature {
+    background: rgba(255,255,255,0.18);
+
+    padding: 12px;
+
+    margin: 14px 0;
+
+    border-radius: 7px;
+
+    font-size: 12px;
+}
+
+.feature strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.feature span {
+    display: block;
+    font-size: 11px;
+}
+
+.welcome-buttons {
+    margin-top: 45px;
+    text-align: center;
+}
+
+.welcome-buttons .white-btn {
+    width: 55%;
+    margin: 10px auto;
+    display: block;
+}
+
+
+
+
+button {
+    background: #2865ee;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px;
+
+    width: 100%;
+
+    border-radius: 6px;
+
+    margin-top: 15px;
+
+    cursor: pointer;
+
+    font-size: 13px;
+
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1748c9;
+}
+
+.white-btn {
+    background: white;
+
+    color: #2865ee;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+}
+
+.white-btn:hover {
+    background: #eeeeee;
+    color: #1748c9;
+}
+
+
+
+.auth-screen {
+    background: #f2f3f5;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 15px;
+}
+
+.form-card {
+    background: white;
+
+    width: 100%;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.form-card h2 {
+    margin-top: 0;
+}
+
+.login-options {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 5px;
+
+    margin: 10px 0;
+
+    font-size: 10px;
+}
+
+.remember-label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 0;
+}
+
+.remember-label input {
+    width: auto;
+    margin: 0;
+}
+
+.login-options a {
+    white-space: nowrap;
+}
+
+.bottom-text {
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+
+/* =================================
+   FORMS AND INPUTS
+================================= */
+
+form {
+    text-align: left;
+}
+
+label {
+    display: block;
+
+    text-align: left;
+
+    font-size: 12px;
+
+    color: #444444;
+
+    margin-top: 10px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+
+    padding: 11px;
+
+    margin: 7px 0;
+
+    border: 1px solid #dddddd;
+
+    border-radius: 6px;
+
+    font-size: 12px;
+
+    font-family: Arial, sans-serif;
+
+    background: white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+
+    border-color: #2865ee;
+
+    box-shadow: 0 0 0 2px rgba(40,101,238,0.12);
+}
+
+input[type="file"] {
+    padding: 9px;
+    font-size: 11px;
+}
+
+textarea {
+    min-height: 65px;
+    resize: vertical;
+}
+
+a {
+    color: #2865ee;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+
+.register-screen {
+    background: #ffffff;
+
+    overflow-y: auto;
+
+    max-height: 90vh;
+}
+
+.register-card h2 {
+    font-size: 17px;
+    margin-top: 0;
+}
+
+.register-card {
+    width: 100%;
+}
+
+
+
+
+.success-screen {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.success-content {
+    width: 100%;
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+
+    background: #e3f8eb;
+
+    color: #22a45a;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 20px;
+
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.success-content h2 {
+    color: #22a45a;
+}
+
+.success-content p {
+    font-size: 13px;
+}
+
+
+/* =================================
+   TABLET RESPONSIVE DESIGN
+================================= */
+
+@media screen and (min-width: 601px) {
+
+    .screen {
+        max-width: 420px;
+    }
+
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+        align-items: flex-start;
+    }
+
+    .screen {
+        max-width: 100%;
+        min-height: 550px;
+        padding: 20px;
+    }
+
+    .home-screen,
+    .welcome-screen {
+        padding: 0;
+    }
+
+    .home-content {
+        padding: 28px 20px;
+    }
+
+    .home-content .white-btn {
+        margin-top: 100px;
+    }
+
+    .auth-screen {
+        padding: 10px;
+    }
+
+    .form-card {
+        padding: 15px;
+    }
+
+    .register-screen {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+}
+
+
+/* =================================
+   ACCESSIBILITY
+================================= */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #91b4ff;
+    outline-offset: 3px;
+}

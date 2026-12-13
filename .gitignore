@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+venv/
+.venv/
+env/
+**/venv/
+**/.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# React / Node
+node_modules/
+dist/
+
+# Django generated files
+staticfiles/
+media/
+**/media/
+
+# Database files and backups
+*.sqlite3
+*.db
+*.sql
+*.bak
+
+# Secret keys and certificates
+*.pem
+*.key
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+# Uploaded student files and personal documents
+backend/student_profiles/certificates/
+backend/student_profiles/cvs/
+backend/student_profiles/documents/

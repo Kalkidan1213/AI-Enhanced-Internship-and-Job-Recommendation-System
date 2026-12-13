@@ -1,0 +1,12 @@
+/* Global reset — original project design will be added separately */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}

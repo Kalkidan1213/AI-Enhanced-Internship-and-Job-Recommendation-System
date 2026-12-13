@@ -1,0 +1,529 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Enhanced Job Matching</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HOME PAGE ================= -->
+
+<section class="screen home-screen" id="home">
+
+    <header class="navbar">
+        <h3>AI Enhanced Job Matching</h3>
+
+        <button class="menu-btn"
+                type="button"
+                aria-label="Menu">
+            ☰
+        </button>
+    </header>
+
+    <div class="home-content">
+
+        <span class="tag">
+            AI-Powered Career Platform
+        </span>
+
+        <h1>
+            Find Internships and Jobs
+            That Match Your Skills
+        </h1>
+
+        <p>
+            Our AI-enhanced job matching system analyzes
+            your qualifications, interests, and skills
+            to connect you with relevant opportunities.
+        </p>
+
+        <button class="white-btn"
+                onclick="showPage('welcome')">
+            Get Started
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WELCOME PAGE ================= -->
+
+<section class="screen welcome-screen hidden"
+         id="welcome">
+
+    <div class="welcome-content">
+
+        <h2>
+            Welcome to AI Enhanced Job Matching
+        </h2>
+
+        <p>
+            Create your account and receive AI-powered
+            internship and job recommendations based on
+            your qualifications, skills and interests.
+        </p>
+
+        <div class="feature">
+
+            <strong>✓ AI Recommendations</strong>
+
+            <span>
+                Personalized opportunities tailored for you.
+            </span>
+
+        </div>
+
+        <div class="feature">
+
+            <strong>✓ Verified Companies</strong>
+
+            <span>
+                Connect with trusted employers.
+            </span>
+
+        </div>
+
+        <div class="feature">
+
+            <strong>✓ Easy Application Process</strong>
+
+            <span>
+                Apply with just a few clicks.
+            </span>
+
+        </div>
+
+        <div class="welcome-buttons">
+
+            <button class="white-btn"
+                    onclick="showPage('login')">
+                Login
+            </button>
+
+            <button class="white-btn"
+                    onclick="showPage('register')">
+                Register
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= LOGIN PAGE ================= -->
+
+<section class="screen auth-screen hidden"
+         id="login">
+
+    <div class="form-card">
+
+        <h2>Welcome Back</h2>
+
+        <p class="subtitle">
+            Login to continue
+        </p>
+
+        <form id="loginForm">
+
+            <label for="loginEmail">
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="Email Address"
+                autocomplete="email"
+                required
+            >
+
+            <label for="loginPassword">
+                Password
+            </label>
+
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Password"
+                autocomplete="current-password"
+                required
+            >
+
+            <label for="loginRole">
+                Select Role
+            </label>
+
+            <select id="loginRole" required>
+
+                <option value="">
+                    Select Role
+                </option>
+
+                <option value="Student">
+                    Student
+                </option>
+
+                <option value="Graduate">
+                    Graduate
+                </option>
+
+            </select>
+
+            <div class="login-options">
+
+                <label class="remember-label">
+
+                    <input
+                        type="checkbox"
+                        id="rememberMe"
+                    >
+
+                    Remember Me
+
+                </label>
+
+                <a href="#"
+                   id="forgotPassword">
+                    Forgot Password?
+                </a>
+
+            </div>
+
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <p class="bottom-text">
+
+            Don't have an account?
+
+            <a href="#"
+               onclick="showPage('register')">
+                Register
+            </a>
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= REGISTRATION PAGE ================= -->
+
+<section class="screen register-screen hidden"
+         id="register">
+
+    <div class="register-card">
+
+        <h2>Student/Graduate Registration</h2>
+
+        <form id="registerForm">
+
+            <label for="regName">
+                Full Name
+            </label>
+
+            <input
+                type="text"
+                id="regName"
+                placeholder="Full Name"
+                autocomplete="name"
+                required
+            >
+
+            <label for="regEmail">
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="regEmail"
+                placeholder="Email Address"
+                autocomplete="email"
+                required
+            >
+
+            <label for="regPhone">
+                Phone Number
+            </label>
+
+            <input
+                type="tel"
+                id="regPhone"
+                placeholder="Phone Number"
+                autocomplete="tel"
+                required
+            >
+
+            <label for="regRole">
+                Role
+            </label>
+
+            <select id="regRole" required>
+
+                <option value="">
+                    Select Role
+                </option>
+
+                <option value="Student">
+                    Student
+                </option>
+
+                <option value="Graduate">
+                    Graduate
+                </option>
+
+            </select>
+
+            <label for="regPassword">
+                Password
+            </label>
+
+            <input
+                type="password"
+                id="regPassword"
+                placeholder="Password (minimum 8 characters)"
+                minlength="8"
+                autocomplete="new-password"
+                required
+            >
+
+            <label for="confirmPassword">
+                Confirm Password
+            </label>
+
+            <input
+                type="password"
+                id="confirmPassword"
+                placeholder="Confirm Password"
+                minlength="8"
+                autocomplete="new-password"
+                required
+            >
+
+            <label for="regQualification">
+                Qualifications
+            </label>
+
+            <input
+                type="text"
+                id="regQualification"
+                placeholder="E.g. Software Engineering"
+                required
+            >
+
+            <label for="regSkills">
+                Skills
+            </label>
+
+            <input
+                type="text"
+                id="regSkills"
+                placeholder="E.g. Java, Python, Android"
+                required
+            >
+
+            <label for="regInterests">
+                Career Interests
+            </label>
+
+            <textarea
+                id="regInterests"
+                placeholder="E.g. AI, Mobile Development, Cybersecurity"
+                required
+            ></textarea>
+
+            <label for="regCV">
+                Upload CV (PDF)
+            </label>
+
+            <input
+                type="file"
+                id="regCV"
+                accept=".pdf,application/pdf"
+                required
+            >
+
+            <button type="submit">
+                Register
+            </button>
+
+        </form>
+
+        <p class="bottom-text">
+
+            Already have an account?
+
+            <a href="#"
+               onclick="showPage('login')">
+                Login
+            </a>
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= APPLICATION PAGE ================= -->
+
+<section class="screen auth-screen hidden"
+         id="application">
+
+    <div class="form-card">
+
+        <h2>Job Application Form</h2>
+
+        <p class="subtitle">
+            Complete your application
+        </p>
+
+        <form id="applicationForm">
+
+            <label for="appName">
+                Full Name
+            </label>
+
+            <input
+                type="text"
+                id="appName"
+                placeholder="Full Name"
+                required
+            >
+
+            <label for="appEmail">
+                Email Address
+            </label>
+
+            <input
+                type="email"
+                id="appEmail"
+                placeholder="Email Address"
+                required
+            >
+
+            <label for="appPhone">
+                Phone Number
+            </label>
+
+            <input
+                type="tel"
+                id="appPhone"
+                placeholder="Phone Number"
+                required
+            >
+
+            <label for="appQualification">
+                Qualifications
+            </label>
+
+            <input
+                type="text"
+                id="appQualification"
+                placeholder="Qualifications"
+                required
+            >
+
+            <label for="appSkills">
+                Skills
+            </label>
+
+            <input
+                type="text"
+                id="appSkills"
+                placeholder="Skills"
+                required
+            >
+
+            <label for="appCV">
+                Upload CV (PDF)
+            </label>
+
+            <input
+                type="file"
+                id="appCV"
+                accept=".pdf,application/pdf"
+                required
+            >
+
+            <label for="appCertificates">
+                Upload Certificates (PDF)
+            </label>
+
+            <input
+                type="file"
+                id="appCertificates"
+                accept=".pdf,application/pdf"
+                multiple
+            >
+
+            <label for="coverLetter">
+                Cover Letter
+            </label>
+
+            <textarea
+                id="coverLetter"
+                placeholder="Write your cover letter here..."
+                required
+            ></textarea>
+
+            <button type="submit">
+                Apply Now
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SUCCESS PAGE ================= -->
+
+<section class="screen success-screen hidden"
+         id="success">
+
+    <div class="success-content">
+
+        <div class="success-icon">
+            ✓
+        </div>
+
+        <h2>
+            Application Submitted!
+        </h2>
+
+        <p>
+            Your application has been successfully submitted.
+            We will review your profile and contact you soon.
+        </p>
+
+        <button onclick="showPage('home')">
+            Back To Home
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
